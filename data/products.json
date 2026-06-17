@@ -1,0 +1,122 @@
+[
+  {
+    "product_id": "931daf44",
+    "name": "Laptop Pro",
+    "price": 1299.99,
+    "stock": 7,
+    "category": "Electronics",
+    "description": "High-performance pro laptop",
+    "rating": 0.0,
+    "total_ratings": 0,
+    "created_date": "2026-06-16",
+    "reviews": []
+  },
+  {
+    "product_id": "4a108228",
+    "name": "Wireless Headphones",
+    "price": 89.99,
+    "stock": 20,
+    "category": "Electronics",
+    "description": "Noise-cancelling wireless headphones",
+    "rating": 0.0,
+    "total_ratings": 0,
+    "created_date": "2026-06-16",
+    "reviews": []
+  },
+  {
+    "product_id": "259b9319",
+    "name": "Smart Watch",
+    "price": 249.99,
+    "stock": 20,
+    "category": "Electronics",
+    "description": "Fitness tracker smartwatch",
+    "rating": 0.0,
+    "total_ratings": 0,
+    "created_date": "2026-06-16",
+    "reviews": []
+  },
+  {
+    "product_id": "b398b7df",
+    "name": "Running Shoes",
+    "price": 79.99,
+    "stock": 25,
+    "category": "Sports",
+    "description": "Comfortable running shoes",
+    "rating": 0.0,
+    "total_ratings": 0,
+    "created_date": "2026-06-16",
+    "reviews": []
+  },
+  {
+    "product_id": "f2137dfa",
+    "name": "Backpack",
+    "price": 49.99,
+    "stock": 40,
+    "category": "Accessories",
+    "description": "Durable everyday backpack",
+    "rating": 0.0,
+    "total_ratings": 0,
+    "created_date": "2026-06-16",
+    "reviews": []
+  },
+  {
+    "product_id": "c5fb69a6",
+    "name": "Coffee Maker",
+    "price": 159.99,
+    "stock": 12,
+    "category": "Home",
+    "description": "12-cup programmable coffee maker",
+    "rating": 0.0,
+    "total_ratings": 0,
+    "created_date": "2026-06-16",
+    "reviews": []
+  },
+  {
+    "product_id": "f859d52f",
+    "name": "Desk Lamp",
+    "price": 34.99,
+    "stock": 50,
+    "category": "Home",
+    "description": "LED adjustable desk lamp",
+    "rating": 0.0,
+    "total_ratings": 0,
+    "created_date": "2026-06-16",
+    "reviews": []
+  },
+  {
+    "product_id": "9a682aec",
+    "name": "Novel Book Set",
+    "price": 29.99,
+    "stock": 35,
+    "category": "Books",
+    "description": "Collection of 5 bestselling novels",
+    "rating": 0.0,
+    "total_ratings": 0,
+    "created_date": "2026-06-16",
+    "reviews": []
+  },
+  {
+    "product_id": "8e2c6e53",
+    "name": "Wireless Mouse",
+    "price": 39.99,
+    "stock": 45,
+    "category": "Electronics",
+    "description": "Ergonomic wireless mouse",
+    "rating": 0.0,
+    "total_ratings": 0,
+    "created_date": "2026-06-16",
+    "reviews": []
+  },
+  {
+    "product_id": "4cc46cf6",
+    "name": "Water Bottle",
+    "price": 19.99,
+    "stock": 60,
+    "category": "Accessories",
+    "description": "Insulated stainless steel bottle",
+    "rating": 0.0,
+    "total_ratings": 0,
+    "created_date": "2026-06-16",
+    "reviews": []
+  }
+]

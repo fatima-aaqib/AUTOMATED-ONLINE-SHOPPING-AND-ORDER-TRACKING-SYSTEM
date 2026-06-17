@@ -1,0 +1,218 @@
+[
+  {
+    "order_id": "ORD-20260616-0160",
+    "customer_id": "1553c3da",
+    "customer_name": "fatima",
+    "customer_email": "fatima@gmail.com",
+    "items": [
+      {
+        "product": {
+          "product_id": "931daf44",
+          "name": "Laptop Pro",
+          "price": 1299.99,
+          "stock": 4,
+          "category": "Electronics",
+          "description": "High-performance pro laptop",
+          "rating": 0.0,
+          "total_ratings": 0,
+          "created_date": "2026-06-16",
+          "reviews": []
+        },
+        "quantity": 11,
+        "price_at_purchase": 1299.99
+      }
+    ],
+    "order_date": "2026-06-16 18:59:16",
+    "status": "PLACED",
+    "status_history": [
+      {
+        "status": "PLACED",
+        "timestamp": "2026-06-16 18:59:16",
+        "comment": "Order has been placed successfully."
+      }
+    ],
+    "total_amount": 14299.89,
+    "shipping_address": "karachi",
+    "payment_method": "Cash on Delivery"
+  },
+  {
+    "order_id": "ORD-20260616-0706",
+    "customer_id": "1553c3da",
+    "customer_name": "fatima",
+    "customer_email": "fatima@gmail.com",
+    "items": [
+      {
+        "product": {
+          "product_id": "f2137dfa",
+          "name": "Backpack",
+          "price": 49.99,
+          "stock": 29,
+          "category": "Accessories",
+          "description": "Durable everyday backpack",
+          "rating": 0.0,
+          "total_ratings": 0,
+          "created_date": "2026-06-16",
+          "reviews": []
+        },
+        "quantity": 11,
+        "price_at_purchase": 49.99
+      }
+    ],
+    "order_date": "2026-06-16 19:14:22",
+    "status": "PLACED",
+    "status_history": [
+      {
+        "status": "PLACED",
+        "timestamp": "2026-06-16 19:14:22",
+        "comment": "Order has been placed successfully."
+      }
+    ],
+    "total_amount": 549.89,
+    "shipping_address": "karachi",
+    "payment_method": "Cash on Delivery"
+  },
+  {
+    "order_id": "ORD-20260616-0943",
+    "customer_id": "1553c3da",
+    "customer_name": "fatima",
+    "customer_email": "fatima@gmail.com",
+    "items": [
+      {
+        "product": {
+          "product_id": "931daf44",
+          "name": "Laptop Pro",
+          "price": 1299.99,
+          "stock": 3,
+          "category": "Electronics",
+          "description": "High-performance pro laptop",
+          "rating": 0.0,
+          "total_ratings": 0,
+          "created_date": "2026-06-16",
+          "reviews": []
+        },
+        "quantity": 12,
+        "price_at_purchase": 1299.99
+      }
+    ],
+    "order_date": "2026-06-16 19:32:36",
+    "status": "PLACED",
+    "status_history": [
+      {
+        "status": "PLACED",
+        "timestamp": "2026-06-16 19:32:36",
+        "comment": "Order has been placed successfully."
+      }
+    ],
+    "total_amount": 15599.88,
+    "shipping_address": "karachi",
+    "payment_method": "Cash on Delivery"
+  },
+  {
+    "order_id": "ORD-20260616-0278",
+    "customer_id": "1553c3da",
+    "customer_name": "fatima",
+    "customer_email": "fatima@gmail.com",
+    "items": [
+      {
+        "product": {
+          "product_id": "931daf44",
+          "name": "Laptop Pro",
+          "price": 1299.99,
+          "stock": 7,
+          "category": "Electronics",
+          "description": "High-performance pro laptop",
+          "rating": 0.0,
+          "total_ratings": 0,
+          "created_date": "2026-06-16",
+          "reviews": []
+        },
+        "quantity": 8,
+        "price_at_purchase": 1299.99
+      }
+    ],
+    "order_date": "2026-06-16 19:46:08",
+    "status": "PLACED",
+    "status_history": [
+      {
+        "status": "PLACED",
+        "timestamp": "2026-06-16 19:46:08",
+        "comment": "Order has been placed successfully."
+      }
+    ],
+    "total_amount": 10399.92,
+    "shipping_address": "karachi",
+    "payment_method": "Cash on Delivery"
+  },
+  {
+    "order_id": "ORD-20260617-0701",
+    "customer_id": "444f131e",
+    "customer_name": "Ayesha",
+    "customer_email": "ayesha123@gmail.com",
+    "items": [
+      {
+        "product": {
+          "product_id": "4a108228",
+          "name": "Wireless Headphones",
+          "price": 89.99,
+          "stock": 20,
+          "category": "Electronics",
+          "description": "Noise-cancelling wireless headphones",
+          "rating": 0.0,
+          "total_ratings": 0,
+          "created_date": "2026-06-16",
+          "reviews": []
+        },
+        "quantity": 10,
+        "price_at_purchase": 89.99
+      }
+    ],
+    "order_date": "2026-06-17 10:40:37",
+    "status": "PLACED",
+    "status_history": [
+      {
+        "status": "PLACED",
+        "timestamp": "2026-06-17 10:40:37",
+        "comment": "Order has been placed successfully."
+      }
+    ],
+    "total_amount": 899.9,
+    "shipping_address": "550",
+    "payment_method": "Cash on Delivery"
+  },
+  {
+    "order_id": "ORD-20260617-0953",
+    "customer_id": "78ddebe1",
+    "customer_name": "waliya",
+    "customer_email": "waliya@gmail.com",
+    "items": [
+      {
+        "product": {
+          "product_id": "931daf44",
+          "name": "Laptop Pro",
+          "price": 1299.99,
+          "stock": 2,
+          "category": "Electronics",
+          "description": "High-performance pro laptop",
+          "rating": 0.0,
+          "total_ratings": 0,
+          "created_date": "2026-06-16",
+          "reviews": []
+        },
+        "quantity": 5,
+        "price_at_purchase": 1299.99
+      }
+    ],
+    "order_date": "2026-06-17 10:47:16",
+    "status": "PLACED",
+    "status_history": [
+      {
+        "status": "PLACED",
+        "timestamp": "2026-06-17 10:47:16",
+        "comment": "Order has been placed successfully."
+      }
+    ],
+    "total_amount": 6499.95,
+    "shipping_address": "dha karachi",
+    "payment_method": "Cash on Delivery"
+  }
+]
